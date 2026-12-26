@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ASCII Face Studio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>ASCII FACE STUDIO</h1>
+    <p>Turn your photo into cinematic character art</p>
+  </header>
+
+  <main>
+    <section class="controls">
+      <label class="upload">
+        Choose Your Face Photo
+        <input type="file" id="photo" accept="image/*">
+      </label>
+
+      <label>Character density
+        <input type="range" id="density" min="50" max="150" value="105">
+      </label>
+
+      <label>Contrast
+        <input type="range" id="contrast" min="50" max="200" value="125">
+      </label>
+
+      <button id="previewBtn">PREVIEW</button>
+      <button id="recordBtn">CREATE 23-SECOND VIDEO</button>
+      <p id="status">Upload a clear front-facing photo to begin.</p>
+    </section>
+
+    <section class="stage">
+      <canvas id="art" width="1080" height="1920"></canvas>
+    </section>
+
+    <section class="editor">
+      <div class="editor-top">
+        <span class="dot red"></span>
+        <span class="dot yellow"></span>
+        <span class="dot green"></span>
+        <span class="filename">ascii_eyes.py</span>
+      </div>
+      <pre id="codeView"></pre>
+      <div class="editor-bottom">Python · UTF-8 · ASCII FACE STUDIO</div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
