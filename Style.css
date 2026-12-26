@@ -1,0 +1,157 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 20px;
+  background: #080b10;
+  color: #e6edf3;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+header h1 {
+  color: #35e6a1;
+  letter-spacing: 3px;
+  font-size: 28px;
+}
+
+header p {
+  color: #8995a5;
+}
+
+main {
+  max-width: 720px;
+  margin: auto;
+}
+
+.controls {
+  background: #111923;
+  border: 1px solid #263444;
+  border-radius: 12px;
+  padding: 18px;
+  margin: 20px 0;
+  display: grid;
+  gap: 15px;
+}
+
+.upload,
+button {
+  display: block;
+  width: 100%;
+  padding: 13px;
+  border-radius: 7px;
+  border: 1px solid #35e6a1;
+  background: #10291f;
+  color: #35e6a1;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.upload input {
+  display: block;
+  width: 100%;
+  margin-top: 10px;
+}
+
+button {
+  background: #35e6a1;
+  color: #06130d;
+  font-size: 15px;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+label {
+  text-align: left;
+  color: #c8d3df;
+}
+
+input[type="range"] {
+  width: 100%;
+  margin-top: 8px;
+}
+
+#status {
+  color: #9baaba;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.stage {
+  width: 100%;
+  max-width: 540px;
+  margin: 20px auto;
+  border: 1px solid #263444;
+  background: #050709;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.editor {
+  margin: 20px auto;
+  background: #10151d;
+  border: 1px solid #303a49;
+  border-radius: 8px;
+  overflow: hidden;
+  text-align: left;
+}
+
+.editor-top {
+  background: #1b222c;
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.red { background: #ff5f57; }
+.yellow { background: #febc2e; }
+.green { background: #28c840; }
+
+.filename {
+  margin-left: 12px;
+  color: #cbd5e1;
+  font-size: 13px;
+}
+
+#codeView {
+  min-height: 260px;
+  padding: 15px;
+  margin: 0;
+  color: #9cdcfe;
+  font: 12px/1.7 monospace;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.editor-bottom {
+  background: #087f68;
+  color: white;
+  padding: 7px 12px;
+  font-size: 11px;
+}
+
+@media (max-width: 500px) {
+  body {
+    padding: 10px;
+  }
+
+  header h1 {
+    font-size: 22px;
+  }
+}
